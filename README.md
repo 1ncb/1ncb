@@ -1,1 +1,1 @@
-![Duck Dog ASCII](./duck-dog-ascii-color.gif)
+![Duck Dog](./duck-dog-wide.gif)
